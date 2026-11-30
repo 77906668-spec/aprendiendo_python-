@@ -1,0 +1,25 @@
+numeros = [1, 2, 3, 4, 5]
+print(numeros)
+numeros.append(6)
+print(numeros)
+numeros.insert(2, 2.5)
+print(numeros)
+
+numbers = [111, 7, 2, 1]  #creacion de lista con nombre numbers
+print(len(numbers))       # mostrando la longitud de la lista (cantidad de elementos)
+print(numbers)            # mostrando la lista completa (elemontos de la lista)
+
+numbers.append(4)         # agregando un elemento al final de la lista
+print(len(numbers))       # mostrando la longitud de la lista (cantidad de elementos)
+print(numbers)            # mostrando la lista completa (elemontos de la lista)
+
+numbers.insert(0, 222)    # insertando un elemento en la posicion 0 de la lista
+print(len(numbers))       # mostrando la longitud de la lista (cantidad de elementos)
+print(numbers)            # mostrando la lista completa (elemontos de la lista)
+
+my_list = []  # Creando una lista vacía.
+
+for i in range(5): # Iterando sobre un rango de 0 a 4 (5 no incluido).
+    my_list.append(i + 3) # Agregando el valor de i + 3 a la lista my_list.
+
+print(my_list) ## Mostrando la lista completa (elementos de la lista).
