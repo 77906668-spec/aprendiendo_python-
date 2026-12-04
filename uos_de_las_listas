@@ -1,0 +1,50 @@
+my_list = [10, 1, 8, 3, 5]  # se crea la lista my_list con 5 elementos
+total = 0                   # se crea la variable total y se inicializa en 0
+
+for i in range(len(my_list)): # se hace un recorrido del 0 al 4 (5), indexando valores de la lista my_list (10, 1, 8, 3, 5) 
+    total += my_list[i]       # se declara la variable total,sumando a la misma variable,el valor de i de la lista
+
+print(total)                  # se muestra el ultimo valor de total                 
+
+# el segundo aspecto del bucle for
+my_list = [10, 1, 8, 3, 5]
+total = 0
+ 
+for i in my_list:
+    total += i
+ 
+print(total)
+
+# intercambio de valor de dos variables
+variable_1 = 10
+variable_2 = 15
+ 
+variable_2 = variable_1
+variable_1 = variable_2
+
+print(variable_1, variable_2)
+
+variable_1 = 10
+variable_2 = 15
+
+auxiliary = variable_1
+variable_1 = variable_2
+variable_2 = auxiliary
+
+print("valores intercambiados con un auxiliar: ", variable_1, variable_2)
+
+#
+my_list = [10, 1, 8, 3, 5, 9, 4, 2, 6, 7, 11]
+length = len(my_list)
+for i in range(length // 2):
+    my_list[i], my_list[length - i - 1] = my_list[length - i - 1], my_list[i]
+ 
+print(my_list)
+
+# lab beatles
+beatles = ["John Lennon", "Paul McCartney", "George Harrison"]
+for i in range(2):
+    nuevo_miembro = input("Ingresa el nuevo integrante: ")
+    beatles.append(nuevo_miembro)
+
+
