@@ -1,0 +1,48 @@
+# redanada sin inicio (star)
+my_list = [10, 8, 6, 4, 2]
+new_list = my_list[:3]       # se crea la lista new_list y toma valores de
+                             # de la anterior lista my_list : unicamente desde el indice
+                             # 0 hasta 3 - 1 esto detallada en la rebanada my_list [:3]
+                             # por ello el resultado sera 10, 8, 6   
+print(new_list)
+# rebanada sin final (end)
+my_list = [10, 8, 6, 4, 2]
+new_list = my_list[2:]
+print(new_list)             # se crea la lista new_list y toma valores de la anterior lista my_list :
+                            # los valores seran dede el indice 3 hsta la longitud de la lista (5) por ello el resultado sera [4,2]
+
+# mas sobre la instruccion del 
+my_list = [10, 8, 6, 4, 2]
+del my_list[1:3]            # con la instruccion del y rebanada se elimina 
+                            # los indices 1 y 3-1 (2), quedando como resultado [8, 6]
+print(my_list)
+
+# eliminar todos los elementos a la vez
+my_list = [10, 8, 6, 4, 2]
+del my_list[:]               # con la rebanada vacia se eliminaran todos los elementos
+print(my_list) 
+
+# eliminacion de una lista
+my_list = [10, 8, 6, 4, 2]
+del my_list                 # elimina la lista
+print(my_list)              # muestra la lista pero sale error porque ya no existe la lista
+
+
+# los operadores in y not in
+my_list = [0, 3, 12, 8, 2]
+
+print(5 in my_list)         # verifica si el elemento 5 esta almacnado
+print(5 not in my_list)     # verifica si el elemento no esta en la lista
+print(12 in my_list)        # verifica si el elemento 12 esta almacenado
+
+# programa simple com lista
+my_list = [17, 3, 11, 5, 1, 9, 7, 15, 13]
+largest = my_list[0]                # se declara la variable larget y tendra como valor el indice 0 de la lista
+                                    # en este caso valdara 12
+
+for i in range(1, len(my_list)):    # se hace recorrido desde el indice 1 hasta el ultimo
+    if my_list[i] > largest:        # si i = 3 es mayor a larget valdra i
+        largest = my_list[i]        # cuando es verdadero larget valdra i
+                                    # cuando sea falso seguira con el bucle
+print(largest)
+           
